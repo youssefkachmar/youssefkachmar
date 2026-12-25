@@ -3,14 +3,14 @@
 <desc id="desc">Public contribution intensity over the past year. Dark squares mean no contributions; brighter pink means more.</desc>
 <rect x="1" y="1" width="958" height="228" rx="12" fill="#0d1117" stroke="#462036"/>
 <g font-family="Consolas,monospace"><text x="25" y="30" fill="#ff2d78" font-size="13">CONTRIBUTIONS / PAST YEAR</text>
-<text x="935" y="30" text-anchor="end" fill="#a6a9bd" font-size="11">UPDATED 2026-12-24</text>
+<text x="935" y="30" text-anchor="end" fill="#a6a9bd" font-size="11">UPDATED 2026-12-25</text>
 <rect x="48" y="65" width="12" height="12" rx="2" fill="#1d1822"><title>2025-12-21: contribution level 0/4</title></rect>
 <rect x="48" y="81" width="12" height="12" rx="2" fill="#1d1822"><title>2025-12-22: contribution level 0/4</title></rect>
 <rect x="48" y="97" width="12" height="12" rx="2" fill="#1d1822"><title>2025-12-23: contribution level 0/4</title></rect>
 <rect x="48" y="113" width="12" height="12" rx="2" fill="#50182e"><title>2025-12-24: contribution level 1/4</title></rect>
 <rect x="48" y="129" width="12" height="12" rx="2" fill="#ff2d78"><title>2025-12-25: contribution level 4/4</title></rect>
 <rect x="48" y="145" width="12" height="12" rx="2" fill="#8d1e49"><title>2025-12-26: contribution level 2/4</title></rect>
-<rect x="48" y="161" width="12" height="12" rx="2" fill="#8d1e49"><title>2025-12-27: contribution level 2/4</title></rect>
+<rect x="48" y="161" width="12" height="12" rx="2" fill="#50182e"><title>2025-12-27: contribution level 1/4</title></rect>
 <rect x="64" y="65" width="12" height="12" rx="2" fill="#1d1822"><title>2025-12-28: contribution level 0/4</title></rect>
 <rect x="64" y="81" width="12" height="12" rx="2" fill="#50182e"><title>2025-12-29: contribution level 1/4</title></rect>
 <rect x="64" y="97" width="12" height="12" rx="2" fill="#1d1822"><title>2025-12-30: contribution level 0/4</title></rect>
@@ -63,12 +63,12 @@
 <rect x="160" y="145" width="12" height="12" rx="2" fill="#1d1822"><title>2026-02-13: contribution level 0/4</title></rect>
 <rect x="160" y="161" width="12" height="12" rx="2" fill="#1d1822"><title>2026-02-14: contribution level 0/4</title></rect>
 <rect x="176" y="65" width="12" height="12" rx="2" fill="#1d1822"><title>2026-02-15: contribution level 0/4</title></rect>
-<rect x="176" y="81" width="12" height="12" rx="2" fill="#ff2d78"><title>2026-02-16: contribution level 4/4</title></rect>
+<rect x="176" y="81" width="12" height="12" rx="2" fill="#cd245f"><title>2026-02-16: contribution level 3/4</title></rect>
 <rect x="176" y="97" width="12" height="12" rx="2" fill="#1d1822"><title>2026-02-17: contribution level 0/4</title></rect>
 <rect x="176" y="113" width="12" height="12" rx="2" fill="#1d1822"><title>2026-02-18: contribution level 0/4</title></rect>
 <rect x="176" y="129" width="12" height="12" rx="2" fill="#1d1822"><title>2026-02-19: contribution level 0/4</title></rect>
 <rect x="176" y="145" width="12" height="12" rx="2" fill="#1d1822"><title>2026-02-20: contribution level 0/4</title></rect>
-<rect x="176" y="161" width="12" height="12" rx="2" fill="#ff2d78"><title>2026-02-21: contribution level 4/4</title></rect>
+<rect x="176" y="161" width="12" height="12" rx="2" fill="#cd245f"><title>2026-02-21: contribution level 3/4</title></rect>
 <rect x="192" y="65" width="12" height="12" rx="2" fill="#ff2d78"><title>2026-02-22: contribution level 4/4</title></rect>
 <rect x="192" y="81" width="12" height="12" rx="2" fill="#1d1822"><title>2026-02-23: contribution level 0/4</title></rect>
 <rect x="192" y="97" width="12" height="12" rx="2" fill="#1d1822"><title>2026-02-24: contribution level 0/4</title></rect>
@@ -138,7 +138,7 @@
 <rect x="336" y="81" width="12" height="12" rx="2" fill="#1d1822"><title>2026-04-27: contribution level 0/4</title></rect>
 <rect x="336" y="97" width="12" height="12" rx="2" fill="#1d1822"><title>2026-04-28: contribution level 0/4</title></rect>
 <rect x="336" y="113" width="12" height="12" rx="2" fill="#1d1822"><title>2026-04-29: contribution level 0/4</title></rect>
-<rect x="336" y="129" width="12" height="12" rx="2" fill="#8d1e49"><title>2026-04-30: contribution level 2/4</title></rect>
+<rect x="336" y="129" width="12" height="12" rx="2" fill="#50182e"><title>2026-04-30: contribution level 1/4</title></rect>
 <text x="336" y="53" fill="#a6a9bd" font-size="10">May</text>
 <rect x="336" y="145" width="12" height="12" rx="2" fill="#1d1822"><title>2026-05-01: contribution level 0/4</title></rect>
 <rect x="336" y="161" width="12" height="12" rx="2" fill="#1d1822"><title>2026-05-02: contribution level 0/4</title></rect>
@@ -204,9 +204,9 @@
 <rect x="480" y="97" width="12" height="12" rx="2" fill="#50182e"><title>2026-06-30: contribution level 1/4</title></rect>
 <text x="480" y="53" fill="#a6a9bd" font-size="10">Jul</text>
 <rect x="480" y="113" width="12" height="12" rx="2" fill="#1d1822"><title>2026-07-01: contribution level 0/4</title></rect>
-<rect x="480" y="129" width="12" height="12" rx="2" fill="#8d1e49"><title>2026-07-02: contribution level 2/4</title></rect>
+<rect x="480" y="129" width="12" height="12" rx="2" fill="#50182e"><title>2026-07-02: contribution level 1/4</title></rect>
 <rect x="480" y="145" width="12" height="12" rx="2" fill="#1d1822"><title>2026-07-03: contribution level 0/4</title></rect>
-<rect x="480" y="161" width="12" height="12" rx="2" fill="#8d1e49"><title>2026-07-04: contribution level 2/4</title></rect>
+<rect x="480" y="161" width="12" height="12" rx="2" fill="#50182e"><title>2026-07-04: contribution level 1/4</title></rect>
 <rect x="496" y="65" width="12" height="12" rx="2" fill="#1d1822"><title>2026-07-05: contribution level 0/4</title></rect>
 <rect x="496" y="81" width="12" height="12" rx="2" fill="#1d1822"><title>2026-07-06: contribution level 0/4</title></rect>
 <rect x="496" y="97" width="12" height="12" rx="2" fill="#1d1822"><title>2026-07-07: contribution level 0/4</title></rect>
@@ -312,7 +312,7 @@
 <rect x="720" y="81" width="12" height="12" rx="2" fill="#1d1822"><title>2026-10-12: contribution level 0/4</title></rect>
 <rect x="720" y="97" width="12" height="12" rx="2" fill="#1d1822"><title>2026-10-13: contribution level 0/4</title></rect>
 <rect x="720" y="113" width="12" height="12" rx="2" fill="#1d1822"><title>2026-10-14: contribution level 0/4</title></rect>
-<rect x="720" y="129" width="12" height="12" rx="2" fill="#ff2d78"><title>2026-10-15: contribution level 4/4</title></rect>
+<rect x="720" y="129" width="12" height="12" rx="2" fill="#cd245f"><title>2026-10-15: contribution level 3/4</title></rect>
 <rect x="720" y="145" width="12" height="12" rx="2" fill="#1d1822"><title>2026-10-16: contribution level 0/4</title></rect>
 <rect x="720" y="161" width="12" height="12" rx="2" fill="#1d1822"><title>2026-10-17: contribution level 0/4</title></rect>
 <rect x="736" y="65" width="12" height="12" rx="2" fill="#1d1822"><title>2026-10-18: contribution level 0/4</title></rect>
@@ -356,14 +356,14 @@
 <rect x="816" y="97" width="12" height="12" rx="2" fill="#1d1822"><title>2026-11-24: contribution level 0/4</title></rect>
 <rect x="816" y="113" width="12" height="12" rx="2" fill="#1d1822"><title>2026-11-25: contribution level 0/4</title></rect>
 <rect x="816" y="129" width="12" height="12" rx="2" fill="#1d1822"><title>2026-11-26: contribution level 0/4</title></rect>
-<rect x="816" y="145" width="12" height="12" rx="2" fill="#cd245f"><title>2026-11-27: contribution level 3/4</title></rect>
+<rect x="816" y="145" width="12" height="12" rx="2" fill="#8d1e49"><title>2026-11-27: contribution level 2/4</title></rect>
 <rect x="816" y="161" width="12" height="12" rx="2" fill="#8d1e49"><title>2026-11-28: contribution level 2/4</title></rect>
 <rect x="832" y="65" width="12" height="12" rx="2" fill="#8d1e49"><title>2026-11-29: contribution level 2/4</title></rect>
 <rect x="832" y="81" width="12" height="12" rx="2" fill="#1d1822"><title>2026-11-30: contribution level 0/4</title></rect>
 <text x="832" y="53" fill="#a6a9bd" font-size="10">Dec</text>
 <rect x="832" y="97" width="12" height="12" rx="2" fill="#50182e"><title>2026-12-01: contribution level 1/4</title></rect>
 <rect x="832" y="113" width="12" height="12" rx="2" fill="#8d1e49"><title>2026-12-02: contribution level 2/4</title></rect>
-<rect x="832" y="129" width="12" height="12" rx="2" fill="#ff2d78"><title>2026-12-03: contribution level 4/4</title></rect>
+<rect x="832" y="129" width="12" height="12" rx="2" fill="#cd245f"><title>2026-12-03: contribution level 3/4</title></rect>
 <rect x="832" y="145" width="12" height="12" rx="2" fill="#1d1822"><title>2026-12-04: contribution level 0/4</title></rect>
 <rect x="832" y="161" width="12" height="12" rx="2" fill="#1d1822"><title>2026-12-05: contribution level 0/4</title></rect>
 <rect x="848" y="65" width="12" height="12" rx="2" fill="#1d1822"><title>2026-12-06: contribution level 0/4</title></rect>
@@ -372,19 +372,20 @@
 <rect x="848" y="113" width="12" height="12" rx="2" fill="#ff2d78"><title>2026-12-09: contribution level 4/4</title></rect>
 <rect x="848" y="129" width="12" height="12" rx="2" fill="#50182e"><title>2026-12-10: contribution level 1/4</title></rect>
 <rect x="848" y="145" width="12" height="12" rx="2" fill="#cd245f"><title>2026-12-11: contribution level 3/4</title></rect>
-<rect x="848" y="161" width="12" height="12" rx="2" fill="#ff2d78"><title>2026-12-12: contribution level 4/4</title></rect>
+<rect x="848" y="161" width="12" height="12" rx="2" fill="#cd245f"><title>2026-12-12: contribution level 3/4</title></rect>
 <rect x="864" y="65" width="12" height="12" rx="2" fill="#8d1e49"><title>2026-12-13: contribution level 2/4</title></rect>
 <rect x="864" y="81" width="12" height="12" rx="2" fill="#1d1822"><title>2026-12-14: contribution level 0/4</title></rect>
 <rect x="864" y="97" width="12" height="12" rx="2" fill="#cd245f"><title>2026-12-15: contribution level 3/4</title></rect>
 <rect x="864" y="113" width="12" height="12" rx="2" fill="#ff2d78"><title>2026-12-16: contribution level 4/4</title></rect>
 <rect x="864" y="129" width="12" height="12" rx="2" fill="#50182e"><title>2026-12-17: contribution level 1/4</title></rect>
-<rect x="864" y="145" width="12" height="12" rx="2" fill="#8d1e49"><title>2026-12-18: contribution level 2/4</title></rect>
+<rect x="864" y="145" width="12" height="12" rx="2" fill="#50182e"><title>2026-12-18: contribution level 1/4</title></rect>
 <rect x="864" y="161" width="12" height="12" rx="2" fill="#cd245f"><title>2026-12-19: contribution level 3/4</title></rect>
-<rect x="880" y="65" width="12" height="12" rx="2" fill="#cd245f"><title>2026-12-20: contribution level 3/4</title></rect>
+<rect x="880" y="65" width="12" height="12" rx="2" fill="#8d1e49"><title>2026-12-20: contribution level 2/4</title></rect>
 <rect x="880" y="81" width="12" height="12" rx="2" fill="#1d1822"><title>2026-12-21: contribution level 0/4</title></rect>
-<rect x="880" y="97" width="12" height="12" rx="2" fill="#8d1e49"><title>2026-12-22: contribution level 2/4</title></rect>
+<rect x="880" y="97" width="12" height="12" rx="2" fill="#50182e"><title>2026-12-22: contribution level 1/4</title></rect>
 <rect x="880" y="113" width="12" height="12" rx="2" fill="#50182e"><title>2026-12-23: contribution level 1/4</title></rect>
-<rect x="880" y="129" width="12" height="12" rx="2" fill="#1d1822"><title>2026-12-24: contribution level 0/4</title></rect>
+<rect x="880" y="129" width="12" height="12" rx="2" fill="#ff2d78"><title>2026-12-24: contribution level 4/4</title></rect>
+<rect x="880" y="145" width="12" height="12" rx="2" fill="#1d1822"><title>2026-12-25: contribution level 0/4</title></rect>
 <text x="25" y="207" fill="#a6a9bd" font-size="10">PUBLIC ACTIVITY</text><text x="790" y="207" fill="#a6a9bd" font-size="10">LESS</text>
 <rect x="822" y="197" width="12" height="12" rx="2" fill="#1d1822"/>
 <rect x="838" y="197" width="12" height="12" rx="2" fill="#50182e"/>
